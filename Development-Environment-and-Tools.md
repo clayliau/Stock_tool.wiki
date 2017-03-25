@@ -8,6 +8,7 @@
     5. urllib: url link tool
     6. http.client: http handling tool
     7. re: regular expression module
+    8. sklearn: scikit Learn. http://scikit-learn.org/stable/index.html
 # Project Management
 1. Waffle.io page: https://waffle.io/clayliau/Stock_tool
 2. Slack: https://stocktoolworkinggroup.slack.com
@@ -16,3 +17,5 @@
 # Database Tool
 1. DB Browser for SQLite: http://sqlitebrowser.org/
 2. Db Visualizer: https://www.dbvis.com/
+# Machine Learning Basic Course:
+1. Intro. Machine Learning: https://classroom.udacity.com/courses/ud120/
