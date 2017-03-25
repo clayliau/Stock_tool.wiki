@@ -18,4 +18,4 @@
 1. DB Browser for SQLite: http://sqlitebrowser.org/
 2. Db Visualizer: https://www.dbvis.com/
 # Machine Learning Basic Course:
-1. Intro. Machine Learning: https://classroom.udacity.com/courses/ud120/
+1. Udacity - Intro. Machine Learning: https://classroom.udacity.com/courses/ud120/
