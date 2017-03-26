@@ -19,3 +19,4 @@
 2. Db Visualizer: https://www.dbvis.com/
 # Machine Learning Basic Course:
 1. Udacity - Intro. Machine Learning: https://classroom.udacity.com/courses/ud120/
+2. Chinese Online video of Machine Learning: https://morvanzhou.github.io/tutorials/
